@@ -1,172 +1,172 @@
 {
   "INVE-B.ST": {
     "data": {
-      "pe": 6.0,
-      "pb": 1.17,
-      "ev_ebit": 6.28,
-      "direct_yield_pct": 1.33,
+      "pe": 5.91,
+      "pb": 1.15,
+      "ev_ebit": 6.2,
+      "direct_yield_pct": 1.35,
       "next_report": "2027-01-22",
-      "avanza_last": 420.5,
-      "avanza_change_pct": -0.28
+      "avanza_last": 414.35,
+      "avanza_change_pct": -1.74
     },
-    "fetched_at": "2026-12-01 10:09",
-    "epoch": 1796116191.2291188
+    "fetched_at": "2026-12-02 08:23",
+    "epoch": 1796196231.6668656
   },
   "ATCO-B.ST": {
     "data": {
-      "pe": 29.47,
-      "pb": 6.87,
-      "ev_ebit": 23.08,
-      "direct_yield_pct": 1.79,
+      "pe": 29.75,
+      "pb": 6.94,
+      "ev_ebit": 23.3,
+      "direct_yield_pct": 1.78,
       "next_report": "2027-01-28",
-      "avanza_last": 167.4,
-      "avanza_change_pct": 0.06
+      "avanza_last": 169.0,
+      "avanza_change_pct": 1.02
     },
-    "fetched_at": "2026-12-01 10:09",
-    "epoch": 1796116194.3081727
+    "fetched_at": "2026-12-02 08:23",
+    "epoch": 1796196233.5289958
   },
   "SWED-A.ST": {
     "data": {
-      "pe": 15.03,
+      "pe": 14.99,
       "pb": 2.15,
-      "ev_ebit": 85.81,
-      "direct_yield_pct": 4.94,
+      "ev_ebit": 85.78,
+      "direct_yield_pct": 4.96,
       "next_report": "2027-01-27",
-      "avanza_last": 413.9,
-      "avanza_change_pct": 0.49
+      "avanza_last": 412.7,
+      "avanza_change_pct": 0.19
     },
-    "fetched_at": "2026-12-01 10:09",
-    "epoch": 1796116196.8303263
+    "fetched_at": "2026-12-02 08:23",
+    "epoch": 1796196235.1529691
   },
   "SAAB-B.ST": {
     "data": {
-      "pe": 46.04,
-      "pb": 6.62,
-      "ev_ebit": 34.51,
-      "direct_yield_pct": 0.37,
+      "pe": 45.7,
+      "pb": 6.58,
+      "ev_ebit": 34.25,
+      "direct_yield_pct": 0.38,
       "next_report": "2027-02-05",
-      "avanza_last": 644.5,
-      "avanza_change_pct": 0.67
+      "avanza_last": 639.8,
+      "avanza_change_pct": -0.06
     },
-    "fetched_at": "2026-12-01 10:09",
-    "epoch": 1796116199.2589955
+    "fetched_at": "2026-12-02 08:23",
+    "epoch": 1796196236.8462913
   },
   "VOLV-B.ST": {
     "data": {
-      "pe": 17.08,
-      "pb": 3.49,
-      "ev_ebit": 17.24,
-      "direct_yield_pct": 2.59,
+      "pe": 17.25,
+      "pb": 3.52,
+      "ev_ebit": 17.36,
+      "direct_yield_pct": 2.56,
       "next_report": "2027-01-27",
-      "avanza_last": 328.2,
-      "avanza_change_pct": -0.33
+      "avanza_last": 331.4,
+      "avanza_change_pct": 0.64
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116201.83233
+    "fetched_at": "2026-12-02 08:23",
+    "epoch": 1796196238.677147
   },
   "KINV-B.ST": {
     "data": {
-      "pe": -2.6,
-      "pb": 0.67,
-      "ev_ebit": -1.45,
+      "pe": -2.56,
+      "pb": 0.66,
+      "ev_ebit": -1.42,
       "direct_yield_pct": 0.0,
       "next_report": "2027-02-04",
-      "avanza_last": 72.28,
-      "avanza_change_pct": -1.04
+      "avanza_last": 71.18,
+      "avanza_change_pct": -2.55
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116204.2981029
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196240.0668244
   },
   "SEB-A.ST": {
     "data": {
-      "pe": 13.48,
+      "pe": 13.49,
       "pb": 1.77,
-      "ev_ebit": 75.76,
+      "ev_ebit": 75.77,
       "direct_yield_pct": 3.98,
       "next_report": "2027-01-27",
-      "avanza_last": 213.4,
-      "avanza_change_pct": 0.33
+      "avanza_last": 213.6,
+      "avanza_change_pct": 0.42
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116206.7105637
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196241.9070222
   },
   "BEAMMW-B.ST": {
     "data": {
-      "pe": -21.66,
-      "pb": 4.71,
-      "ev_ebit": -22.07,
+      "pe": -21.81,
+      "pb": 4.74,
+      "ev_ebit": -22.25,
       "direct_yield_pct": 0.0,
       "next_report": "2027-02-17",
-      "avanza_last": 17.38,
-      "avanza_change_pct": -1.59
+      "avanza_last": 17.5,
+      "avanza_change_pct": -0.91
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116209.6128297
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196244.0856946
   },
   "NANEXA.ST": {
     "data": {
-      "pe": 12.7,
-      "pb": 6.24,
-      "ev_ebit": 12.72,
+      "pe": 12.53,
+      "pb": 6.15,
+      "ev_ebit": 12.54,
       "direct_yield_pct": 0.0,
       "next_report": "2027-02-12",
-      "avanza_last": 9.78,
-      "avanza_change_pct": -0.2
+      "avanza_last": 9.65,
+      "avanza_change_pct": -1.53
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116211.9682148
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196245.2115197
   },
   "FREEM.ST": {
     "data": {
-      "pe": -2.17,
-      "pb": 1.54,
-      "ev_ebit": -2.1,
+      "pe": -2.19,
+      "pb": 1.56,
+      "ev_ebit": -2.12,
       "direct_yield_pct": 0.0,
       "next_report": "2027-02-23",
-      "avanza_last": 1.03,
-      "avanza_change_pct": 0.0
+      "avanza_last": 1.038,
+      "avanza_change_pct": 0.78
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116214.4475834
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196246.5578961
   },
   "INDU-C.ST": {
     "data": {
-      "pe": 4.21,
-      "pb": 1.02,
-      "ev_ebit": 4.25,
-      "direct_yield_pct": 1.67,
+      "pe": 4.18,
+      "pb": 1.01,
+      "ev_ebit": 4.23,
+      "direct_yield_pct": 1.68,
       "next_report": "2027-02-05",
-      "avanza_last": 524.0,
-      "avanza_change_pct": -0.8
+      "avanza_last": 520.6,
+      "avanza_change_pct": -1.44
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116216.2275648
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196248.3239815
   },
   "CLA-B.ST": {
     "data": {
-      "pe": 19.42,
-      "pb": 2.89,
-      "ev_ebit": 15.85,
-      "direct_yield_pct": 2.25,
+      "pe": 19.25,
+      "pb": 2.86,
+      "ev_ebit": 15.72,
+      "direct_yield_pct": 2.27,
       "next_report": "2027-02-03",
-      "avanza_last": 62.15,
-      "avanza_change_pct": 1.55
+      "avanza_last": 61.6,
+      "avanza_change_pct": 0.65
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116218.8977442
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196250.1494665
   },
   "BOL.ST": {
     "data": {
-      "pe": 9.91,
-      "pb": 1.65,
-      "ev_ebit": 8.1,
-      "direct_yield_pct": 2.21,
+      "pe": 9.84,
+      "pb": 1.64,
+      "ev_ebit": 8.05,
+      "direct_yield_pct": 2.22,
       "next_report": "2027-02-03",
-      "avanza_last": 498.1,
-      "avanza_change_pct": 1.24
+      "avanza_last": 494.4,
+      "avanza_change_pct": 0.49
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116221.354337
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196251.6938324
   },
   "KAKEL.ST": {
     "data": {
@@ -178,20 +178,20 @@
       "avanza_last": 10.4,
       "avanza_change_pct": 0.0
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116223.6576335
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196253.1083248
   },
   "LATO-B.ST": {
     "data": {
-      "pe": 18.91,
-      "pb": 3.0,
-      "ev_ebit": 37.17,
-      "direct_yield_pct": 2.33,
+      "pe": 18.77,
+      "pb": 2.97,
+      "ev_ebit": 36.92,
+      "direct_yield_pct": 2.34,
       "next_report": "2027-02-09",
-      "avanza_last": 219.2,
-      "avanza_change_pct": 2.53
+      "avanza_last": 217.6,
+      "avanza_change_pct": 1.78
     },
-    "fetched_at": "2026-12-01 10:10",
-    "epoch": 1796116225.426422
+    "fetched_at": "2026-12-02 08:24",
+    "epoch": 1796196254.648577
   }
 }
