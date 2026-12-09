@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 05:27 svensk tid",
+  "updated": "2026-12-09 05:43 svensk tid",
   "stocks": {
     "INVE-B.ST": {
       "price": 419.55,
@@ -1778,13 +1778,13 @@
       "market_regime_warning": null
     },
     "CL=F": {
-      "price": 82.28,
-      "change": 0.85,
-      "rsi": 41.8,
+      "price": 82.38,
+      "change": 0.97,
+      "rsi": 42.1,
       "ma50": 90.99,
       "ma200": 89.33,
-      "macd": -2.447,
-      "bollinger": 0.27,
+      "macd": -2.439,
+      "bollinger": 0.28,
       "w52": 0.47,
       "trend": 0.45,
       "signal": "HALL",
@@ -1833,12 +1833,12 @@
       "market_regime_warning": null
     },
     "GC=F": {
-      "price": 3808.1,
+      "price": 3808.4,
       "change": 0.62,
-      "rsi": 47.0,
+      "rsi": 47.1,
       "ma50": 3965.78,
       "ma200": 4370.21,
-      "macd": -69.254,
+      "macd": -69.23,
       "bollinger": 0.61,
       "w52": 0.16,
       "trend": 0.5,
@@ -1888,13 +1888,13 @@
       "market_regime_warning": null
     },
     "SI=F": {
-      "price": 45.59,
-      "change": 2.14,
+      "price": 45.58,
+      "change": 2.11,
       "rsi": 45.8,
       "ma50": 51.8,
       "ma200": 65.54,
-      "macd": -2.117,
-      "bollinger": 0.53,
+      "macd": -2.119,
+      "bollinger": 0.52,
       "w52": 0.07,
       "trend": 0.35,
       "signal": "HALL",
@@ -1943,15 +1943,15 @@
       "market_regime_warning": null
     },
     "BTC-USD": {
-      "price": 47353.65,
-      "change": -0.11,
-      "rsi": 24.3,
-      "ma50": 67745.47,
-      "ma200": 70410.86,
-      "macd": -5973.713,
+      "price": 47416.5,
+      "change": 0.03,
+      "rsi": 24.4,
+      "ma50": 67746.72,
+      "ma200": 70411.18,
+      "macd": -5968.7,
       "bollinger": 0.15,
       "w52": 0.1,
-      "trend": 0.45,
+      "trend": 0.5,
       "signal": "HALL",
       "styrka": 5,
       "ok": true,
@@ -2005,13 +2005,13 @@
       "market_regime_warning": null
     },
     "ETH-USD": {
-      "price": 1417.01,
-      "change": -1.74,
-      "rsi": 26.3,
-      "ma50": 1950.06,
-      "ma200": 2071.27,
-      "macd": -148.342,
-      "bollinger": 0.11,
+      "price": 1419.83,
+      "change": -1.54,
+      "rsi": 26.4,
+      "ma50": 1950.12,
+      "ma200": 2071.28,
+      "macd": -148.117,
+      "bollinger": 0.12,
       "w52": 0.06,
       "trend": 0.35,
       "signal": "HALL",
@@ -2287,7 +2287,7 @@
     "score": 0,
     "breadth_above_ma50_pct": 56.2,
     "pct_positive_today": 46.9,
-    "sp500_futures": -0.19,
+    "sp500_futures": -0.22,
     "n": 32
   },
   "avanza_status": {
@@ -2302,6 +2302,6 @@
     "stale_symbols": [],
     "cache_hours": 12,
     "healthy": true,
-    "checked": "2026-12-09 05:27"
+    "checked": "2026-12-09 05:43"
   }
 }
