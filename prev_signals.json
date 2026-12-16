@@ -1,12 +1,12 @@
 {
   "INVE-B.ST": {
     "signal": "KOP",
-    "styrka": 8,
+    "styrka": 7,
     "news_score": 0
   },
   "ATCO-B.ST": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "SWED-A.ST": {
@@ -15,18 +15,18 @@
     "news_score": 0
   },
   "SAAB-B.ST": {
-    "signal": "KOP",
-    "styrka": 7,
-    "news_score": 0
-  },
-  "VOLV-B.ST": {
     "signal": "HALL",
     "styrka": 5,
     "news_score": 0
   },
+  "VOLV-B.ST": {
+    "signal": "SALJ",
+    "styrka": 4,
+    "news_score": 0
+  },
   "KINV-B.ST": {
     "signal": "KOP",
-    "styrka": 7,
+    "styrka": 8,
     "news_score": 0
   },
   "SEB-A.ST": {
@@ -36,7 +36,7 @@
   },
   "BEAMMW-B.ST": {
     "signal": "KOP",
-    "styrka": 8,
+    "styrka": 7,
     "news_score": 0
   },
   "NANEXA.ST": {
@@ -56,7 +56,7 @@
   },
   "CLA-B.ST": {
     "signal": "SALJ",
-    "styrka": 3,
+    "styrka": 4,
     "news_score": 0
   },
   "BOL.ST": {
@@ -75,8 +75,8 @@
     "news_score": 0
   },
   "NVO": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 3,
     "news_score": 0
   },
   "SHEL": {
@@ -85,8 +85,8 @@
     "news_score": 0
   },
   "SIEGY": {
-    "signal": "HALL",
-    "styrka": 6,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "NSRGY": {
@@ -95,13 +95,13 @@
     "news_score": 0
   },
   "EADSY": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "KOP",
+    "styrka": 7,
     "news_score": 0
   },
   "AZN": {
-    "signal": "KOP",
-    "styrka": 8,
+    "signal": "HALL",
+    "styrka": 6,
     "news_score": 0
   },
   "BAESY": {
@@ -115,53 +115,53 @@
     "news_score": 0
   },
   "INTC": {
+    "signal": "HALL",
+    "styrka": 6,
+    "news_score": 0
+  },
+  "AAPL": {
+    "signal": "KOP",
+    "styrka": 7,
+    "news_score": 0
+  },
+  "MSFT": {
     "signal": "KOP",
     "styrka": 8,
     "news_score": 0
   },
-  "AAPL": {
-    "signal": "HALL",
-    "styrka": 6,
-    "news_score": 0
-  },
-  "MSFT": {
-    "signal": "HALL",
-    "styrka": 6,
-    "news_score": 0
-  },
   "AMZN": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "GOOGL": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "META": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "TSLA": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "BRK-B": {
     "signal": "KOP",
-    "styrka": 9,
+    "styrka": 8,
     "news_score": 0
   },
   "LLY": {
     "signal": "KOP",
-    "styrka": 9,
+    "styrka": 10,
     "news_score": 0
   },
   "CL=F": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "GC=F": {
@@ -170,8 +170,8 @@
     "news_score": 0
   },
   "SI=F": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": 0
   },
   "BTC-USD": {
@@ -186,17 +186,17 @@
   },
   "JEDI.DE": {
     "signal": "HALL",
-    "styrka": 5,
+    "styrka": 6,
     "news_score": 0
   },
   "XACTHDIV.ST": {
     "signal": "KOP",
-    "styrka": 8,
+    "styrka": 9,
     "news_score": 0
   },
   "QUTM.DE": {
-    "signal": "SALJ",
-    "styrka": 3,
+    "signal": "HALL",
+    "styrka": 6,
     "news_score": 0
   }
 }
