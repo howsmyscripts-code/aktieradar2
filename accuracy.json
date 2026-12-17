@@ -136972,8 +136972,9 @@
     "rsi": 38.3,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 40.21,
+    "correct": false,
+    "pct_change": 1.51
   },
   "2026-12-17_SHEL": {
     "date": "2026-12-17",
@@ -136996,8 +136997,9 @@
     "rsi": 37.2,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 92.35,
+    "correct": true,
+    "pct_change": 3.31
   },
   "2026-12-17_SIEGY": {
     "date": "2026-12-17",
@@ -137020,8 +137022,9 @@
     "rsi": 36.5,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 136.7,
+    "correct": false,
+    "pct_change": 3.49
   },
   "2026-12-17_NSRGY": {
     "date": "2026-12-17",
@@ -137044,8 +137047,9 @@
     "rsi": 23.4,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 97.72,
+    "correct": false,
+    "pct_change": -1.36
   },
   "2026-12-17_EADSY": {
     "date": "2026-12-17",
@@ -137068,8 +137072,9 @@
     "rsi": 47.7,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 52.81,
+    "correct": true,
+    "pct_change": 0.46
   },
   "2026-12-17_AZN": {
     "date": "2026-12-17",
@@ -137092,8 +137097,9 @@
     "rsi": 31.5,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 175.7,
+    "correct": false,
+    "pct_change": 1.22
   },
   "2026-12-17_BAESY": {
     "date": "2026-12-17",
@@ -137116,8 +137122,9 @@
     "rsi": 65.6,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 103.83,
+    "correct": false,
+    "pct_change": -0.27
   },
   "2026-12-17_NVDA": {
     "date": "2026-12-17",
@@ -137140,8 +137147,9 @@
     "rsi": 27.9,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 137.77,
+    "correct": false,
+    "pct_change": 11.75
   },
   "2026-12-17_INTC": {
     "date": "2026-12-17",
@@ -137164,8 +137172,9 @@
     "rsi": 48.8,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 58.59,
+    "correct": true,
+    "pct_change": 9.21
   },
   "2026-12-17_AAPL": {
     "date": "2026-12-17",
@@ -137188,8 +137197,9 @@
     "rsi": 21.7,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 328.73,
+    "correct": true,
+    "pct_change": 0.66
   },
   "2026-12-17_MSFT": {
     "date": "2026-12-17",
@@ -137212,8 +137222,9 @@
     "rsi": 23.9,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 439.2,
+    "correct": true,
+    "pct_change": 4.0
   },
   "2026-12-17_AMZN": {
     "date": "2026-12-17",
@@ -137236,8 +137247,9 @@
     "rsi": 56.3,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 259.43,
+    "correct": false,
+    "pct_change": 3.65
   },
   "2026-12-17_GOOGL": {
     "date": "2026-12-17",
@@ -137260,8 +137272,9 @@
     "rsi": 45.3,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 279.92,
+    "correct": false,
+    "pct_change": 5.23
   },
   "2026-12-17_META": {
     "date": "2026-12-17",
@@ -137284,8 +137297,9 @@
     "rsi": 67.7,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 703.8,
+    "correct": false,
+    "pct_change": 3.82
   },
   "2026-12-17_TSLA": {
     "date": "2026-12-17",
@@ -137308,8 +137322,9 @@
     "rsi": 44.2,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 376.03,
+    "correct": false,
+    "pct_change": 3.43
   },
   "2026-12-17_BRK-B": {
     "date": "2026-12-17",
@@ -137332,8 +137347,9 @@
     "rsi": 30.7,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 566.62,
+    "correct": true,
+    "pct_change": 1.51
   },
   "2026-12-17_LLY": {
     "date": "2026-12-17",
@@ -137356,8 +137372,9 @@
     "rsi": 35.9,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 1325.0,
+    "correct": false,
+    "pct_change": -0.46
   },
   "2026-12-17_CL=F": {
     "date": "2026-12-17",
@@ -137380,8 +137397,9 @@
     "rsi": 38.4,
     "profile": "commodity",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 80.64,
+    "correct": false,
+    "pct_change": 2.44
   },
   "2026-12-17_GC=F": {
     "date": "2026-12-17",
@@ -137404,8 +137422,9 @@
     "rsi": 63.9,
     "profile": "commodity",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 3714.2,
+    "correct": true,
+    "pct_change": 0.67
   },
   "2026-12-17_SI=F": {
     "date": "2026-12-17",
@@ -137428,8 +137447,9 @@
     "rsi": 60.2,
     "profile": "commodity",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 43.61,
+    "correct": false,
+    "pct_change": 1.73
   },
   "2026-12-17_BTC-USD": {
     "date": "2026-12-17",
@@ -137452,8 +137472,9 @@
     "rsi": 26.2,
     "profile": "crypto",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 45694.27,
+    "correct": false,
+    "pct_change": 4.16
   },
   "2026-12-17_ETH-USD": {
     "date": "2026-12-17",
@@ -137476,8 +137497,9 @@
     "rsi": 29.8,
     "profile": "crypto",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 1474.82,
+    "correct": false,
+    "pct_change": 9.07
   },
   "2026-12-17_JEDI.DE": {
     "date": "2026-12-17",
