@@ -136597,8 +136597,9 @@
     "rsi": 44.0,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 411.35,
+    "correct": true,
+    "pct_change": 0.99
   },
   "2026-12-17_ATCO-B.ST": {
     "date": "2026-12-17",
@@ -136621,8 +136622,9 @@
     "rsi": 56.8,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 166.1,
+    "correct": false,
+    "pct_change": 2.91
   },
   "2026-12-17_SWED-A.ST": {
     "date": "2026-12-17",
@@ -136645,8 +136647,9 @@
     "rsi": 43.8,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 379.3,
+    "correct": false,
+    "pct_change": -2.99
   },
   "2026-12-17_SAAB-B.ST": {
     "date": "2026-12-17",
@@ -136669,8 +136672,9 @@
     "rsi": 90.1,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 704.5,
+    "correct": false,
+    "pct_change": -3.65
   },
   "2026-12-17_VOLV-B.ST": {
     "date": "2026-12-17",
@@ -136693,8 +136697,9 @@
     "rsi": 66.3,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 330.3,
+    "correct": false,
+    "pct_change": -1.64
   },
   "2026-12-17_KINV-B.ST": {
     "date": "2026-12-17",
@@ -136717,8 +136722,9 @@
     "rsi": 56.8,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 74.94,
+    "correct": true,
+    "pct_change": 4.9
   },
   "2026-12-17_SEB-A.ST": {
     "date": "2026-12-17",
@@ -136741,8 +136747,9 @@
     "rsi": 36.7,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 198.3,
+    "correct": false,
+    "pct_change": -0.78
   },
   "2026-12-17_BEAMMW-B.ST": {
     "date": "2026-12-17",
@@ -136765,8 +136772,9 @@
     "rsi": 44.3,
     "profile": "small_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 16.72,
+    "correct": true,
+    "pct_change": 3.85
   },
   "2026-12-17_NANEXA.ST": {
     "date": "2026-12-17",
@@ -136789,8 +136797,9 @@
     "rsi": 36.8,
     "profile": "small_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 9.8,
+    "correct": true,
+    "pct_change": 4.93
   },
   "2026-12-17_FREEM.ST": {
     "date": "2026-12-17",
@@ -136813,8 +136822,9 @@
     "rsi": 32.8,
     "profile": "small_cap",
     "is_volatile": true,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 0.94,
+    "correct": false,
+    "pct_change": 1.08
   },
   "2026-12-17_INDU-C.ST": {
     "date": "2026-12-17",
@@ -136837,8 +136847,9 @@
     "rsi": 61.9,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 524.8,
+    "correct": false,
+    "pct_change": 0.31
   },
   "2026-12-17_CLA-B.ST": {
     "date": "2026-12-17",
@@ -136861,8 +136872,9 @@
     "rsi": 73.7,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 64.3,
+    "correct": true,
+    "pct_change": -0.62
   },
   "2026-12-17_BOL.ST": {
     "date": "2026-12-17",
@@ -136885,8 +136897,9 @@
     "rsi": 44.4,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 442.3,
+    "correct": true,
+    "pct_change": 2.12
   },
   "2026-12-17_KAKEL.ST": {
     "date": "2026-12-17",
@@ -136909,8 +136922,9 @@
     "rsi": 50.0,
     "profile": "small_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 10.5,
+    "correct": false,
+    "pct_change": 2.94
   },
   "2026-12-17_LATO-B.ST": {
     "date": "2026-12-17",
@@ -136933,8 +136947,9 @@
     "rsi": 37.9,
     "profile": "large_cap",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 212.9,
+    "correct": false,
+    "pct_change": -0.28
   },
   "2026-12-17_NVO": {
     "date": "2026-12-17",
@@ -137485,8 +137500,9 @@
     "rsi": 73.5,
     "profile": "thematic_etf",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 64.86,
+    "correct": false,
+    "pct_change": 2.3
   },
   "2026-12-17_XACTHDIV.ST": {
     "date": "2026-12-17",
@@ -137509,8 +137525,9 @@
     "rsi": 54.8,
     "profile": "broad_etf",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 178.6,
+    "correct": false,
+    "pct_change": -0.4
   },
   "2026-12-17_QUTM.DE": {
     "date": "2026-12-17",
@@ -137533,7 +137550,8 @@
     "rsi": 73.6,
     "profile": "thematic_etf",
     "is_volatile": false,
-    "closing_price": null,
-    "correct": null
+    "closing_price": 22.9,
+    "correct": false,
+    "pct_change": 3.62
   }
 }

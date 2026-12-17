@@ -1,7 +1,7 @@
 {
   "INVE-B.ST": {
-    "signal": "KOP",
-    "styrka": 7,
+    "signal": "HALL",
+    "styrka": 6,
     "news_score": -2
   },
   "ATCO-B.ST": {
@@ -16,7 +16,7 @@
   },
   "SAAB-B.ST": {
     "signal": "HALL",
-    "styrka": 6,
+    "styrka": 5,
     "news_score": 0
   },
   "VOLV-B.ST": {
@@ -26,17 +26,17 @@
   },
   "KINV-B.ST": {
     "signal": "HALL",
-    "styrka": 5,
-    "news_score": 0
-  },
-  "SEB-A.ST": {
-    "signal": "HALL",
     "styrka": 6,
     "news_score": 0
   },
-  "BEAMMW-B.ST": {
+  "SEB-A.ST": {
     "signal": "KOP",
-    "styrka": 8,
+    "styrka": 7,
+    "news_score": 0
+  },
+  "BEAMMW-B.ST": {
+    "signal": "HALL",
+    "styrka": 6,
     "news_score": 0
   },
   "NANEXA.ST": {
@@ -56,7 +56,7 @@
   },
   "CLA-B.ST": {
     "signal": "HALL",
-    "styrka": 5,
+    "styrka": 6,
     "news_score": 0
   },
   "BOL.ST": {
@@ -66,7 +66,7 @@
   },
   "KAKEL.ST": {
     "signal": "SALJ",
-    "styrka": 4,
+    "styrka": 2,
     "news_score": 0
   },
   "LATO-B.ST": {
@@ -76,7 +76,7 @@
   },
   "NVO": {
     "signal": "SALJ",
-    "styrka": 3,
+    "styrka": 4,
     "news_score": -1
   },
   "SHEL": {
@@ -100,13 +100,13 @@
     "news_score": 0
   },
   "AZN": {
-    "signal": "HALL",
-    "styrka": 6,
+    "signal": "SALJ",
+    "styrka": 4,
     "news_score": -2
   },
   "BAESY": {
-    "signal": "SALJ",
-    "styrka": 4,
+    "signal": "HALL",
+    "styrka": 5,
     "news_score": -1
   },
   "NVDA": {
@@ -116,12 +116,12 @@
   },
   "INTC": {
     "signal": "KOP",
-    "styrka": 7,
+    "styrka": 9,
     "news_score": 1
   },
   "AAPL": {
     "signal": "KOP",
-    "styrka": 7,
+    "styrka": 8,
     "news_score": 0
   },
   "MSFT": {
@@ -130,13 +130,13 @@
     "news_score": 1
   },
   "AMZN": {
-    "signal": "HALL",
-    "styrka": 6,
+    "signal": "SALJ",
+    "styrka": 3,
     "news_score": 0
   },
   "GOOGL": {
     "signal": "HALL",
-    "styrka": 5,
+    "styrka": 6,
     "news_score": 1
   },
   "META": {
@@ -145,8 +145,8 @@
     "news_score": 0
   },
   "TSLA": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 3,
     "news_score": 0
   },
   "BRK-B": {
@@ -156,7 +156,7 @@
   },
   "LLY": {
     "signal": "KOP",
-    "styrka": 10,
+    "styrka": 7,
     "news_score": 1
   },
   "CL=F": {
