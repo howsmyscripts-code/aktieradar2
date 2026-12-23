@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 01:23 svensk tid",
+  "updated": "2026-12-23 01:53 svensk tid",
   "stocks": {
     "INVE-B.ST": {
       "price": 418.05,
@@ -1829,13 +1829,13 @@
       "market_regime_warning": null
     },
     "CL=F": {
-      "price": 84.28,
-      "change": 2.86,
-      "rsi": 43.7,
+      "price": 84.32,
+      "change": 2.9,
+      "rsi": 43.9,
       "ma50": 88.87,
       "ma200": 89.59,
-      "macd": -1.793,
-      "bollinger": 0.71,
+      "macd": -1.79,
+      "bollinger": 0.72,
       "w52": 0.5,
       "trend": 0.5,
       "signal": "SALJ",
@@ -1884,12 +1884,12 @@
       "market_regime_warning": null
     },
     "GC=F": {
-      "price": 3617.9,
-      "change": -0.5,
+      "price": 3617.5,
+      "change": -0.51,
       "rsi": 44.8,
-      "ma50": 3870.45,
+      "ma50": 3870.44,
       "ma200": 4296.5,
-      "macd": -54.566,
+      "macd": -54.598,
       "bollinger": 0.25,
       "w52": 0.06,
       "trend": 0.5,
@@ -1939,12 +1939,12 @@
       "market_regime_warning": null
     },
     "SI=F": {
-      "price": 41.74,
-      "change": -0.45,
-      "rsi": 41.0,
+      "price": 41.7,
+      "change": -0.54,
+      "rsi": 40.9,
       "ma50": 48.29,
       "ma200": 63.37,
-      "macd": -1.696,
+      "macd": -1.699,
       "bollinger": 0.27,
       "w52": 0.02,
       "trend": 0.35,
@@ -1994,17 +1994,17 @@
       "market_regime_warning": null
     },
     "BTC-USD": {
-      "price": 47616.61,
-      "change": 5.85,
-      "rsi": 50.9,
-      "ma50": 58350.28,
-      "ma200": 68649.35,
-      "macd": -3482.535,
-      "bollinger": 0.62,
-      "w52": 0.11,
+      "price": 47457.43,
+      "change": 5.5,
+      "rsi": 50.4,
+      "ma50": 58347.1,
+      "ma200": 68648.56,
+      "macd": -3495.233,
+      "bollinger": 0.6,
+      "w52": 0.1,
       "trend": 0.45,
       "signal": "KOP",
-      "styrka": 9,
+      "styrka": 10,
       "ok": true,
       "profile": "crypto",
       "required_confirmations": 2,
@@ -2012,9 +2012,9 @@
       "oversold_confirmations": null,
       "confirmation_details": null,
       "pre_gate_signal": "KOP",
-      "pre_gate_strength": 9,
+      "pre_gate_strength": 10,
       "final_signal": "KOP",
-      "final_strength": 9,
+      "final_strength": 10,
       "ath": 126198.07,
       "momentum": null,
       "earnings_date": null,
@@ -2025,7 +2025,7 @@
       "news_time_horizon": null,
       "fear_greed_warning": null,
       "volume_signal": 0,
-      "divergence": null,
+      "divergence": "POSITIV_DIVERGENS",
       "support_resistance": null,
       "insider_signal": 0,
       "pe_ratio": null,
@@ -2049,13 +2049,13 @@
       "market_regime_warning": null
     },
     "ETH-USD": {
-      "price": 1534.74,
-      "change": 3.3,
-      "rsi": 58.7,
-      "ma50": 1707.65,
-      "ma200": 2036.55,
-      "macd": -52.969,
-      "bollinger": 0.77,
+      "price": 1527.61,
+      "change": 2.82,
+      "rsi": 58.3,
+      "ma50": 1707.51,
+      "ma200": 2036.52,
+      "macd": -53.538,
+      "bollinger": 0.75,
       "w52": 0.14,
       "trend": 0.5,
       "signal": "KOP",
@@ -2326,7 +2326,7 @@
     "score": 1,
     "breadth_above_ma50_pct": 37.5,
     "pct_positive_today": 71.9,
-    "sp500_futures": -0.34,
+    "sp500_futures": -0.33,
     "n": 32
   },
   "avanza_status": {
@@ -2357,6 +2357,6 @@
     ],
     "cache_hours": 12,
     "healthy": false,
-    "checked": "2026-12-23 01:23"
+    "checked": "2026-12-23 01:53"
   }
 }
