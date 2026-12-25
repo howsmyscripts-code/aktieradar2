@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 21:21 svensk tid",
+  "updated": "2026-12-26 00:53 svensk tid",
   "stocks": {
     "INVE-B.ST": {
       "price": 426.15,
@@ -1994,27 +1994,27 @@
       "market_regime_warning": null
     },
     "BTC-USD": {
-      "price": 49294.87,
-      "change": 0.22,
-      "rsi": 57.5,
-      "ma50": 56593.4,
-      "ma200": 68442.6,
-      "macd": -2383.938,
-      "bollinger": 0.88,
-      "w52": 0.14,
+      "price": 49892.07,
+      "change": 1.43,
+      "rsi": 59.1,
+      "ma50": 56605.34,
+      "ma200": 68445.59,
+      "macd": -2336.298,
+      "bollinger": 0.95,
+      "w52": 0.16,
       "trend": 0.55,
-      "signal": "KOP",
-      "styrka": 7,
+      "signal": "HALL",
+      "styrka": 5,
       "ok": true,
       "profile": "crypto",
       "required_confirmations": 2,
       "oversold_label": null,
       "oversold_confirmations": null,
       "confirmation_details": null,
-      "pre_gate_signal": "KOP",
-      "pre_gate_strength": 7,
-      "final_signal": "KOP",
-      "final_strength": 7,
+      "pre_gate_signal": "HALL",
+      "pre_gate_strength": 5,
+      "final_signal": "HALL",
+      "final_strength": 5,
       "ath": 126198.07,
       "momentum": null,
       "earnings_date": null,
@@ -2049,14 +2049,14 @@
       "market_regime_warning": null
     },
     "ETH-USD": {
-      "price": 1573.46,
-      "change": 0.86,
-      "rsi": 61.5,
-      "ma50": 1662.42,
-      "ma200": 2035.16,
-      "macd": -29.246,
-      "bollinger": 0.89,
-      "w52": 0.17,
+      "price": 1589.15,
+      "change": 1.87,
+      "rsi": 62.6,
+      "ma50": 1662.73,
+      "ma200": 2035.24,
+      "macd": -27.995,
+      "bollinger": 0.94,
+      "w52": 0.18,
       "trend": 0.6,
       "signal": "HALL",
       "styrka": 5,
@@ -2285,31 +2285,31 @@
     "INVE-B.ST": {
       "total": 105,
       "correct": 47,
-      "pending": 41,
+      "pending": 42,
       "pct": 44.8
     },
     "SAAB-B.ST": {
       "total": 105,
       "correct": 43,
-      "pending": 41,
+      "pending": 42,
       "pct": 41.0
     },
     "BEAMMW-B.ST": {
       "total": 105,
       "correct": 36,
-      "pending": 41,
+      "pending": 42,
       "pct": 34.3
     },
     "JEDI.DE": {
       "total": 105,
       "correct": 42,
-      "pending": 41,
+      "pending": 42,
       "pct": 40.0
     },
     "XACTHDIV.ST": {
       "total": 105,
       "correct": 43,
-      "pending": 41,
+      "pending": 42,
       "pct": 41.0
     }
   },
@@ -2355,6 +2355,6 @@
     ],
     "cache_hours": 12,
     "healthy": false,
-    "checked": "2026-12-25 21:21"
+    "checked": "2026-12-26 00:53"
   }
 }
