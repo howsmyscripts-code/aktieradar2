@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 15:26 svensk tid",
+  "updated": "2026-12-25 21:21 svensk tid",
   "stocks": {
     "INVE-B.ST": {
       "price": 426.15,
@@ -1994,27 +1994,27 @@
       "market_regime_warning": null
     },
     "BTC-USD": {
-      "price": 49626.85,
-      "change": 0.89,
-      "rsi": 58.4,
-      "ma50": 56600.04,
-      "ma200": 68444.26,
-      "macd": -2357.455,
-      "bollinger": 0.92,
-      "w52": 0.15,
+      "price": 49294.87,
+      "change": 0.22,
+      "rsi": 57.5,
+      "ma50": 56593.4,
+      "ma200": 68442.6,
+      "macd": -2383.938,
+      "bollinger": 0.88,
+      "w52": 0.14,
       "trend": 0.55,
-      "signal": "HALL",
-      "styrka": 5,
+      "signal": "KOP",
+      "styrka": 7,
       "ok": true,
       "profile": "crypto",
       "required_confirmations": 2,
       "oversold_label": null,
       "oversold_confirmations": null,
       "confirmation_details": null,
-      "pre_gate_signal": "HALL",
-      "pre_gate_strength": 5,
-      "final_signal": "HALL",
-      "final_strength": 5,
+      "pre_gate_signal": "KOP",
+      "pre_gate_strength": 7,
+      "final_signal": "KOP",
+      "final_strength": 7,
       "ath": 126198.07,
       "momentum": null,
       "earnings_date": null,
@@ -2049,14 +2049,14 @@
       "market_regime_warning": null
     },
     "ETH-USD": {
-      "price": 1586.38,
-      "change": 1.69,
-      "rsi": 62.4,
-      "ma50": 1662.68,
-      "ma200": 2035.23,
-      "macd": -28.216,
-      "bollinger": 0.93,
-      "w52": 0.18,
+      "price": 1573.46,
+      "change": 0.86,
+      "rsi": 61.5,
+      "ma50": 1662.42,
+      "ma200": 2035.16,
+      "macd": -29.246,
+      "bollinger": 0.89,
+      "w52": 0.17,
       "trend": 0.6,
       "signal": "HALL",
       "styrka": 5,
@@ -2283,34 +2283,34 @@
   },
   "accuracy_summary": {
     "INVE-B.ST": {
-      "total": 104,
-      "correct": 46,
-      "pending": 42,
-      "pct": 44.2
+      "total": 105,
+      "correct": 47,
+      "pending": 41,
+      "pct": 44.8
     },
     "SAAB-B.ST": {
-      "total": 104,
+      "total": 105,
       "correct": 43,
-      "pending": 42,
-      "pct": 41.3
+      "pending": 41,
+      "pct": 41.0
     },
     "BEAMMW-B.ST": {
-      "total": 104,
+      "total": 105,
       "correct": 36,
-      "pending": 42,
-      "pct": 34.6
+      "pending": 41,
+      "pct": 34.3
     },
     "JEDI.DE": {
-      "total": 104,
+      "total": 105,
       "correct": 42,
-      "pending": 42,
-      "pct": 40.4
+      "pending": 41,
+      "pct": 40.0
     },
     "XACTHDIV.ST": {
-      "total": 104,
+      "total": 105,
       "correct": 43,
-      "pending": 42,
-      "pct": 41.3
+      "pending": 41,
+      "pct": 41.0
     }
   },
   "market_breadth": {
@@ -2355,6 +2355,6 @@
     ],
     "cache_hours": 12,
     "healthy": false,
-    "checked": "2026-12-25 15:26"
+    "checked": "2026-12-25 21:21"
   }
 }
