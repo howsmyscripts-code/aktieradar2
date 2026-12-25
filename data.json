@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 01:06 svensk tid",
+  "updated": "2026-12-25 01:59 svensk tid",
   "stocks": {
     "INVE-B.ST": {
       "price": 426.15,
@@ -1994,13 +1994,13 @@
       "market_regime_warning": null
     },
     "BTC-USD": {
-      "price": 49179.53,
-      "change": 4.64,
-      "rsi": 57.4,
-      "ma50": 57126.18,
-      "ma200": 68511.54,
-      "macd": -2757.025,
-      "bollinger": 0.88,
+      "price": 49286.43,
+      "change": 4.87,
+      "rsi": 57.7,
+      "ma50": 57128.32,
+      "ma200": 68512.08,
+      "macd": -2748.497,
+      "bollinger": 0.9,
       "w52": 0.14,
       "trend": 0.5,
       "signal": "KOP",
@@ -2049,12 +2049,12 @@
       "market_regime_warning": null
     },
     "ETH-USD": {
-      "price": 1559.24,
-      "change": 2.3,
+      "price": 1559.28,
+      "change": 2.31,
       "rsi": 60.5,
       "ma50": 1675.62,
       "ma200": 2035.74,
-      "macd": -37.392,
+      "macd": -37.389,
       "bollinger": 0.87,
       "w52": 0.16,
       "trend": 0.55,
@@ -2355,6 +2355,6 @@
     ],
     "cache_hours": 12,
     "healthy": false,
-    "checked": "2026-12-25 01:06"
+    "checked": "2026-12-25 01:59"
   }
 }
