@@ -100,8 +100,8 @@
     "news_score": 0
   },
   "AZN": {
-    "signal": "SALJ",
-    "styrka": 4,
+    "signal": "HALL",
+    "styrka": 6,
     "news_score": -2
   },
   "BAESY": {
@@ -121,7 +121,7 @@
   },
   "AAPL": {
     "signal": "HALL",
-    "styrka": 6,
+    "styrka": 5,
     "news_score": 0
   },
   "MSFT": {
@@ -131,7 +131,7 @@
   },
   "AMZN": {
     "signal": "SALJ",
-    "styrka": 4,
+    "styrka": 2,
     "news_score": 0
   },
   "GOOGL": {
@@ -141,12 +141,12 @@
   },
   "META": {
     "signal": "SALJ",
-    "styrka": 3,
+    "styrka": 4,
     "news_score": 0
   },
   "TSLA": {
-    "signal": "SALJ",
-    "styrka": 4,
+    "signal": "HALL",
+    "styrka": 6,
     "news_score": 0
   },
   "BRK-B": {
@@ -156,7 +156,7 @@
   },
   "LLY": {
     "signal": "KOP",
-    "styrka": 9,
+    "styrka": 7,
     "news_score": 1
   },
   "CL=F": {
