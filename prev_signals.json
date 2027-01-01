@@ -1,8 +1,8 @@
 {
   "INVE-B.ST": {
-    "signal": "KOP",
-    "styrka": 8,
-    "news_score": 0
+    "signal": "HALL",
+    "styrka": 6,
+    "news_score": -2
   },
   "ATCO-B.ST": {
     "signal": "SALJ",
@@ -21,8 +21,8 @@
   },
   "VOLV-B.ST": {
     "signal": "SALJ",
-    "styrka": 2,
-    "news_score": 0
+    "styrka": 3,
+    "news_score": 1
   },
   "KINV-B.ST": {
     "signal": "KOP",
@@ -40,9 +40,9 @@
     "news_score": 0
   },
   "NANEXA.ST": {
-    "signal": "HALL",
-    "styrka": 5,
-    "news_score": 0
+    "signal": "KOP",
+    "styrka": 7,
+    "news_score": 2
   },
   "FREEM.ST": {
     "signal": "HALL",
@@ -60,9 +60,9 @@
     "news_score": 0
   },
   "BOL.ST": {
-    "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "signal": "HALL",
+    "styrka": 6,
+    "news_score": 2
   },
   "KAKEL.ST": {
     "signal": "SALJ",
@@ -76,8 +76,8 @@
   },
   "NVO": {
     "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "styrka": 3,
+    "news_score": -1
   },
   "SHEL": {
     "signal": "KOP",
@@ -85,9 +85,9 @@
     "news_score": 0
   },
   "SIEGY": {
-    "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "signal": "HALL",
+    "styrka": 5,
+    "news_score": 1
   },
   "NSRGY": {
     "signal": "HALL",
@@ -100,48 +100,48 @@
     "news_score": 0
   },
   "AZN": {
-    "signal": "KOP",
-    "styrka": 8,
-    "news_score": 0
+    "signal": "SALJ",
+    "styrka": 4,
+    "news_score": -2
   },
   "BAESY": {
     "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "styrka": 3,
+    "news_score": -1
   },
   "NVDA": {
-    "signal": "HALL",
-    "styrka": 5,
+    "signal": "SALJ",
+    "styrka": 2,
     "news_score": 0
   },
   "INTC": {
     "signal": "KOP",
     "styrka": 7,
-    "news_score": 0
+    "news_score": 1
   },
   "AAPL": {
-    "signal": "HALL",
-    "styrka": 5,
-    "news_score": 0
-  },
-  "MSFT": {
-    "signal": "KOP",
-    "styrka": 9,
-    "news_score": 0
-  },
-  "AMZN": {
-    "signal": "SALJ",
-    "styrka": 3,
-    "news_score": 0
-  },
-  "GOOGL": {
     "signal": "HALL",
     "styrka": 6,
     "news_score": 0
   },
-  "META": {
+  "MSFT": {
+    "signal": "KOP",
+    "styrka": 10,
+    "news_score": 1
+  },
+  "AMZN": {
     "signal": "SALJ",
     "styrka": 4,
+    "news_score": 0
+  },
+  "GOOGL": {
+    "signal": "KOP",
+    "styrka": 7,
+    "news_score": 1
+  },
+  "META": {
+    "signal": "SALJ",
+    "styrka": 3,
     "news_score": 0
   },
   "TSLA": {
@@ -156,8 +156,8 @@
   },
   "LLY": {
     "signal": "KOP",
-    "styrka": 8,
-    "news_score": 0
+    "styrka": 9,
+    "news_score": 1
   },
   "CL=F": {
     "signal": "SALJ",
@@ -165,24 +165,24 @@
     "news_score": 0
   },
   "GC=F": {
-    "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "signal": "HALL",
+    "styrka": 5,
+    "news_score": 1
   },
   "SI=F": {
-    "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "signal": "HALL",
+    "styrka": 5,
+    "news_score": 1
   },
   "BTC-USD": {
-    "signal": "HALL",
-    "styrka": 6,
-    "news_score": 0
+    "signal": "KOP",
+    "styrka": 7,
+    "news_score": 1
   },
   "ETH-USD": {
-    "signal": "SALJ",
-    "styrka": 4,
-    "news_score": 0
+    "signal": "HALL",
+    "styrka": 5,
+    "news_score": 1
   },
   "JEDI.DE": {
     "signal": "SALJ",
